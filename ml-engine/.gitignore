@@ -1,0 +1,16 @@
+# Environments
+venv/
+env/
+.env
+
+# Compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook (jika kamu pakai untuk testing SSA)
+.ipynb_checkpoints
+
+# OS generated files
+.DS_Store
+Thumbs.db
